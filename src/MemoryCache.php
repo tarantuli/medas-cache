@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Medas\Cache;
 
 use Medas\Core\{Attributes\Entrypoint, Interfaces\MemoryCache as MemoryCacheInterface};
+use Medas\ServiceManager\Cache\CacheManager;
 
 /**
  * Keeps values in a PHP array, for the rest of the request or the lifetime of the process.
@@ -15,7 +16,7 @@ use Medas\Core\{Attributes\Entrypoint, Interfaces\MemoryCache as MemoryCacheInte
  *
  * @state Keeps every stored value until it's deleted, the cache is cleared or the process ends. Expired entries are
  *        only removed when they're looked up, so in a long-running worker they keep taking memory.
- * @see \Medas\ServiceManager\Cache\CacheManager Creates one as the `'memory'` cache, through the binding that
+ * @see CacheManager Creates one as the `'memory'` cache, through the binding that
  *      `CachePackage` adds for @class(Medas\Core\Interfaces\MemoryCache).
  */
 #[Entrypoint]

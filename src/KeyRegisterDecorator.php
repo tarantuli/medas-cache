@@ -28,8 +28,8 @@ class KeyRegisterDecorator implements Cache, Clearable
      * @param string $baseDirectory The directory to keep `key_index` in, usually the inner cache's own directory
      */
     public function __construct(
-        private readonly Cache  & Interfaces\TransformsKeys $cache,
-        private readonly string $baseDirectory,
+        private readonly Cache&Interfaces\TransformsKeys $cache,
+        private readonly string                          $baseDirectory,
     )
     {
         $this->readExistingKeys();

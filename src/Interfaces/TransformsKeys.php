@@ -4,11 +4,13 @@ declare(strict_types=1);
 
 namespace Medas\Cache\Interfaces;
 
+use Medas\Cache\KeyRegisterDecorator;
+
 /**
  * A cache that can tell under which identifier it stores the entry for a key, so a key index can record where each
  * entry ended up.
  *
- * @see \Medas\Cache\KeyRegisterDecorator
+ * @see KeyRegisterDecorator
  */
 interface TransformsKeys
 {

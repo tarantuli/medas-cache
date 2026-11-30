@@ -6,6 +6,7 @@ namespace Medas\Cache;
 
 use Medas\Core\Attributes\Entrypoint;
 use Medas\FileSystem\DirectoryCreator;
+use Medas\ServiceManager\Cache\DirectoriesToClear;
 
 /**
  * Stores values in APCu shared memory, under a prefix derived from the namespace and the current generation.
@@ -28,7 +29,7 @@ use Medas\FileSystem\DirectoryCreator;
  * @state Keeps every value it reads or writes in its `MemoryCache` for the lifetime of the instance. The generation is
  *        read once, in the constructor, so an instance that lives longer than a request, like one in a long-running
  *        worker, keeps using its generation after the marker has been removed, until `clear()` is called on it.
- * @see \Medas\ServiceManager\Cache\DirectoriesToClear
+ * @see DirectoriesToClear
  */
 #[Entrypoint]
 class ApcuCache extends BaseCache

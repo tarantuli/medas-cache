@@ -37,8 +37,7 @@ abstract class BaseCacheTestClass extends TestCase
     {
         $cache = $this->getCache();
 
-        $notCacheable = new class implements NotCacheable
-        {
+        $notCacheable = new class implements NotCacheable {
         };
 
         self::assertSame($notCacheable, $cache->get('testNotCacheable', fn() => $notCacheable));
@@ -51,8 +50,7 @@ abstract class BaseCacheTestClass extends TestCase
 
         $cache->set('testNotCacheableReplaces', 'old-value');
 
-        $cache->set('testNotCacheableReplaces', new class implements NotCacheable
-        {
+        $cache->set('testNotCacheableReplaces', new class implements NotCacheable {
         });
 
         self::assertFalse($cache->contains('testNotCacheableReplaces'));

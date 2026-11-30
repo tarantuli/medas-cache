@@ -11,6 +11,7 @@ use Medas\Core\{
     Serializers\PhpSerializer
 };
 use Medas\FileSystem\{DirectoryCreator, Exceptions\FailedToWriteFile, FileFinder, PathNormalizer};
+use Medas\ServiceManager\Cache\DirectoriesToClear;
 
 /**
  * Stores each entry in its own file: a first line with the expiry time (a timestamp, or "never"), followed by the
@@ -28,7 +29,7 @@ use Medas\FileSystem\{DirectoryCreator, Exceptions\FailedToWriteFile, FileFinder
  * @sideEffect Unless `$clearCacheOnInstall` is `false`, the constructor registers the base directory in
  *             `var/dirs-to-clear`, so a `composer install` and `services:clear-caches` empty it.
  * @state Keeps every value it reads or writes in its `MemoryCache` for the lifetime of the instance.
- * @see \Medas\ServiceManager\Cache\DirectoriesToClear
+ * @see DirectoriesToClear
  */
 #[Entrypoint]
 class FileSystemCache extends BaseCache implements FileSystemCacheInterface

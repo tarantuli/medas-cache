@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "057505a288999ca1792b4dae24e1098c",
+    "content-hash": "7e4e7dc0620b5d32fc185b1a9f06ce1e",
     "packages": [
         {
             "name": "morphp/medas-core",
-            "version": "v4.3.13",
+            "version": "v4.8.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-core.git",
-                "reference": "49007112c7c2d72960d773e29327a973e2b973d7"
+                "reference": "59cc30d8de19b99a4d1be60c8a5ffc3d7ccb916c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-core/zipball/49007112c7c2d72960d773e29327a973e2b973d7",
-                "reference": "49007112c7c2d72960d773e29327a973e2b973d7",
+                "url": "https://api.github.com/repos/tarantuli/medas-core/zipball/59cc30d8de19b99a4d1be60c8a5ffc3d7ccb916c",
+                "reference": "59cc30d8de19b99a4d1be60c8a5ffc3d7ccb916c",
                 "shasum": ""
             },
             "require": {
@@ -50,23 +50,23 @@
                 "medas"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-core/tree/v4.3.13",
+                "source": "https://github.com/tarantuli/medas-core/tree/v4.8.5",
                 "issues": "https://github.com/tarantuli/medas-core/issues"
             },
-            "time": "2026-09-14T09:00:48+00:00"
+            "time": "2026-11-23T09:09:21+00:00"
         },
         {
             "name": "morphp/medas-file-system",
-            "version": "v3.0.5",
+            "version": "v3.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-file-system.git",
-                "reference": "2ebd7614f214fa93302a88193f72e2446ceee11e"
+                "reference": "2801a63f8683e924dbb2785796a169a1148a8ae6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-file-system/zipball/2ebd7614f214fa93302a88193f72e2446ceee11e",
-                "reference": "2ebd7614f214fa93302a88193f72e2446ceee11e",
+                "url": "https://api.github.com/repos/tarantuli/medas-file-system/zipball/2801a63f8683e924dbb2785796a169a1148a8ae6",
+                "reference": "2801a63f8683e924dbb2785796a169a1148a8ae6",
                 "shasum": ""
             },
             "require": {
@@ -101,10 +101,10 @@
                 "storage"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-file-system/tree/v3.0.5",
+                "source": "https://github.com/tarantuli/medas-file-system/tree/v3.0.6",
                 "issues": "https://github.com/tarantuli/medas-file-system/issues"
             },
-            "time": "2026-06-15T09:50:47+00:00"
+            "time": "2026-10-11T12:35:31+00:00"
         },
         {
             "name": "psr/event-dispatcher",
@@ -209,20 +209,20 @@
         },
         {
             "name": "morphp/medas-object-instantiator",
-            "version": "v4.0.9",
+            "version": "v4.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-object-instantiator.git",
-                "reference": "c4421df1fe984fa295024c204482b99cc136206a"
+                "reference": "75ff840e5d5ade580767c3c61e103fd1565ac0ab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-object-instantiator/zipball/c4421df1fe984fa295024c204482b99cc136206a",
-                "reference": "c4421df1fe984fa295024c204482b99cc136206a",
+                "url": "https://api.github.com/repos/tarantuli/medas-object-instantiator/zipball/75ff840e5d5ade580767c3c61e103fd1565ac0ab",
+                "reference": "75ff840e5d5ade580767c3c61e103fd1565ac0ab",
                 "shasum": ""
             },
             "require": {
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4.6",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -251,32 +251,33 @@
                 "services"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-object-instantiator/tree/v4.0.9",
+                "source": "https://github.com/tarantuli/medas-object-instantiator/tree/v4.0.14",
                 "issues": "https://github.com/tarantuli/medas-object-instantiator/issues"
             },
-            "time": "2026-08-27T07:30:24+00:00"
+            "time": "2026-11-12T15:53:17+00:00"
         },
         {
             "name": "morphp/medas-service-manager",
-            "version": "v4.0.16",
+            "version": "v4.0.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tarantuli/medas-service-manager.git",
-                "reference": "ccbb0daf38e5429bbd57766693c26faf8d89bade"
+                "reference": "d66c0cf0c3d46a10fa9c9e815c7a94de72b5a113"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tarantuli/medas-service-manager/zipball/ccbb0daf38e5429bbd57766693c26faf8d89bade",
-                "reference": "ccbb0daf38e5429bbd57766693c26faf8d89bade",
+                "url": "https://api.github.com/repos/tarantuli/medas-service-manager/zipball/d66c0cf0c3d46a10fa9c9e815c7a94de72b5a113",
+                "reference": "d66c0cf0c3d46a10fa9c9e815c7a94de72b5a113",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
                 "morphp/medas-console": "^4",
-                "morphp/medas-core": "^4",
+                "morphp/medas-core": "^4.5",
                 "php": "^8.4"
             },
             "require-dev": {
+                "morphp/medas-object-instantiator": "^4",
                 "phpunit/phpunit": "^10"
             },
             "type": "library",
@@ -301,10 +302,10 @@
                 "services"
             ],
             "support": {
-                "source": "https://github.com/tarantuli/medas-service-manager/tree/v4.0.16",
+                "source": "https://github.com/tarantuli/medas-service-manager/tree/v4.0.27",
                 "issues": "https://github.com/tarantuli/medas-service-manager/issues"
             },
-            "time": "2026-09-14T09:01:41+00:00"
+            "time": "2026-11-23T09:11:48+00:00"
         },
         {
             "name": "myclabs/deep-copy",
@@ -368,16 +369,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -419,9 +420,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -864,16 +865,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "10.5.64",
+            "version": "10.5.67",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "0e8c1d19cea35ad97d4887f363d07c78e30fbf06"
+                "reference": "1f3e67dd433817bddfc64afab63977cc4b011374"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/0e8c1d19cea35ad97d4887f363d07c78e30fbf06",
-                "reference": "0e8c1d19cea35ad97d4887f363d07c78e30fbf06",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/1f3e67dd433817bddfc64afab63977cc4b011374",
+                "reference": "1f3e67dd433817bddfc64afab63977cc4b011374",
                 "shasum": ""
             },
             "require": {
@@ -883,7 +884,7 @@
                 "ext-libxml": "*",
                 "ext-mbstring": "*",
                 "ext-xmlwriter": "*",
-                "myclabs/deep-copy": "^1.13.4",
+                "myclabs/deep-copy": "^1.14.0",
                 "phar-io/manifest": "^2.0.4",
                 "phar-io/version": "^3.2.1",
                 "php": ">=8.1",
@@ -900,7 +901,7 @@
                 "sebastian/exporter": "^5.1.4",
                 "sebastian/global-state": "^6.0.2",
                 "sebastian/object-enumerator": "^5.0.0",
-                "sebastian/recursion-context": "^5.0.1",
+                "sebastian/recursion-context": "^5.0.2",
                 "sebastian/type": "^4.0.0",
                 "sebastian/version": "^4.0.1"
             },
@@ -945,7 +946,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/10.5.64"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/10.5.67"
             },
             "funding": [
                 {
@@ -953,7 +954,7 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-07-06T14:50:35+00:00"
+            "time": "2026-11-13T11:07:03+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -1965,7 +1966,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.4"
+        "php": "^8.4|^8.5"
     },
     "platform-dev": {},
     "plugin-api-version": "2.9.0"
