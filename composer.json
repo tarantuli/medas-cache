@@ -15,7 +15,7 @@
   "require": {
     "morphp/medas-core": "^4",
     "morphp/medas-file-system": "^3",
-    "php": "^8.4"
+    "php": "^8.4|^8.5"
   },
   "require-dev": {
     "morphp/medas-object-instantiator": "^4",

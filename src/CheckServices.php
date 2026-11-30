@@ -88,11 +88,11 @@ class CheckServices implements Cache, Clearable
     private function checkValue(string|array $key, mixed $value, \SplObjectStorage $visited): void
     {
         if (is_object($value)) {
-            if ($visited->contains($value)) {
+            if ($visited->offsetExists($value)) {
                 return;
             }
 
-            $visited->attach($value);
+            $visited->offsetSet($value);
 
             if ($this->serviceManager->findImplementingClass($value::class) !== null) {
                 throw new Exceptions\ValueContainsService($key, $value);
