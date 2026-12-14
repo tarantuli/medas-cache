@@ -13,7 +13,7 @@
   ],
   "type": "library",
   "require": {
-    "morphp/medas-core": "^4",
+    "morphp/medas-core": "^4|^5",
     "morphp/medas-file-system": "^3",
     "php": "^8.4|^8.5"
   },
