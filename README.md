@@ -180,3 +180,11 @@ $cache->clear();
 For `FileSystemCache` (unless constructed with `clearCacheOnInstall: false`), each cache directory is registered under `var/dirs-to-clear`, so the post-install script empties all file caches at once without having to list them manually. `ApcuCache` registers its generation directory there in the same way.
 
 After upgrading to this version, clear the file caches once: files in the previous format (a value file plus a `.ttl` file, and a `locks` directory) are no longer read.
+
+## License
+
+Copyright (c) Patrick Morpey
+
+This package is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/); see the `LICENSE` file.
+In short: you may use it in any project, commercial or otherwise. If you distribute modified versions of these files,
+those files must stay under the MPL 2.0 with their copyright notices intact.

@@ -12,6 +12,7 @@
     }
   ],
   "type": "library",
+  "license": "MPL-2.0",
   "require": {
     "morphp/medas-core": "^4|^5",
     "morphp/medas-file-system": "^3",
